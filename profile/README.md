@@ -86,7 +86,8 @@ verification and webhook handling, and comes with runnable examples.
 | Rust | [alad-rust](https://github.com/aladpay/alad-rust) | [![CI](https://github.com/aladpay/alad-rust/actions/workflows/ci.yml/badge.svg)](https://github.com/aladpay/alad-rust/actions/workflows/ci.yml) |
 | Dart / Flutter | [alad-dart](https://github.com/aladpay/alad-dart) | [![CI](https://github.com/aladpay/alad-dart/actions/workflows/ci.yml/badge.svg)](https://github.com/aladpay/alad-dart/actions/workflows/ci.yml) |
 
-You can install the Go SDK today with `go get github.com/aladpay/alad-go`. Until the other SDKs are
+You can install the Go SDK with `go get github.com/aladpay/alad-go` and the Dart SDK with
+`dart pub add alad_dart` ([pub.dev](https://pub.dev/packages/alad_dart)). Until the other SDKs are
 published to their package registries, install them from their GitHub repositories.
 
 ## Contributing and security
