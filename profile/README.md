@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/alad-wordmark-reversed.svg">
-    <img alt="Alad" src="./assets/alad-wordmark.svg" height="64">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aladpay/.github/main/profile/assets/alad-wordmark-reversed.svg">
+    <img alt="Alad" src="https://raw.githubusercontent.com/aladpay/.github/main/profile/assets/alad-wordmark.svg" height="64">
   </picture>
 </p>
 
